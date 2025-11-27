@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat Dokter</title>
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="css/chatcss.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar start -->
+    <nav
+      class="navbar navbar-expand-md fixed-top"
+      style="background: rgba(255, 255, 255, 0.815)"
+    >
+      <div class="container">
+        <a class="navbar-brand text-black fs-3" href="index.html">
+          <img
+            src="img/logo.png"
+            alt=""
+            width="50"
+            height="50"
+            class="d-inline-block"
+          />
+          Sehat<span style="color: #1cbdcf; font-weight: 700">24</span>Jam
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-5">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#"></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="dokter.html">Booking Dokter</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle w-70"
+                href="#"
+                role="button"
+                id="dropdownMenuLink"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Layanan
+              </a>
+
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                <li>
+                  <a class="dropdown-item" href="layanan.html">Layanan</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="kategori.html">Kategori</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="prechat.html">Chat Dokter</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="komunitas.html">Komunitas</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+          </ul>
+          <form class="d-flex ms-5">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-dark" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar end -->
+    <div class="container" style="margin-top: 10%; width: 100%">
+      <!-- <row>
+        <div class="row">
+            <div class="col">
+                <img src="img/previous.png" alt="" style="width: 10%;">
+            </div>
+            <div class="col d-flex align-items-center">
+                <p class="mb-0" style="font-size: 25px; text-align: left; align-items: left;" ><b>Back</b></p>
+            </div>
+        </div>
+        
+    </row> -->
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card" style="width: 22rem; margin-top: 20%">
+            <div class="card-header" style="background-color: #5e95d7">
+              History Chat
+            </div>
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item">
+                <div class="row align-items-center">
+                  <div class="col-md-3">
+                    <img
+                      src="img/pexels-pavel-danilyuk-5998474.jpg"
+                      alt=""
+                      style="width: 100%; border-radius: 50%"
+                    />
+                  </div>
+                  <div class="col-md-9">
+                    <div
+                      style="
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                      "
+                    >
+                      <div>
+                        <p><b>Dr. Widyayanti</b></p>
+                      </div>
+                      <div style="text-align: right; color: #909090">
+                        <p>16.12</p>
+                      </div>
+                    </div>
+                    <h6 style="font-size: 14px; color: #909090">typing....</h6>
+                  </div>
+                </div>
+              </li>
+
+              <li class="list-group-item">
+                <div class="row align-items-center">
+                  <div class="col-md-3">
+                    <img
+                      src="img/duktur.jpeg.jpg"
+                      alt=""
+                      style="width: 100%; border-radius: 50%"
+                    />
+                  </div>
+                  <div class="col-md-9">
+                    <div
+                      style="
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                      "
+                    >
+                      <div>
+                        <p><b>Dr. Larissa Shakila</b></p>
+                      </div>
+                      <div style="text-align: right; color: #909090">
+                        <p>06.50</p>
+                      </div>
+                    </div>
+                    <h6 style="font-size: 14px; color: #909090">Cepat Pulih</h6>
+                  </div>
+                </div>
+              </li>
+              <li class="list-group-item">
+                <div class="row align-items-center">
+                  <div class="col-md-3">
+                    <img
+                      src="img/dokganteng.jpg"
+                      alt=""
+                      style="width: 100%; border-radius: 50%"
+                    />
+                  </div>
+                  <div class="col-md-9">
+                    <div
+                      style="
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                      "
+                    >
+                      <div>
+                        <p><b>Dr. Richard</b></p>
+                      </div>
+                      <div style="text-align: right; color: #909090">
+                        <p>14/11/23</p>
+                      </div>
+                    </div>
+                    <h6 style="font-size: 14px; color: #909090">
+                      Teratur minum obat dan istirahat yang cukup
+                    </h6>
+                  </div>
+                </div>
+              </li>
+              <li class="list-group-item">
+                <div class="row align-items-center">
+                  <div class="col-md-3">
+                    <img
+                      src="img/dokcan.jpg"
+                      alt=""
+                      style="width: 100%; border-radius: 50%"
+                    />
+                  </div>
+                  <div class="col-md-9">
+                    <div
+                      style="
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                      "
+                    >
+                      <div>
+                        <p><b>Dr. Selvie Ananda</b></p>
+                      </div>
+                      <div style="text-align: right; color: #909090">
+                        <p>13/11/23</p>
+                      </div>
+                    </div>
+                    <h6 style="font-size: 14px; color: #909090">
+                      Sehat Selalu
+                    </h6>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-md-8" style="width: 60%">
+          <div class="chat-container">
+            <div class="chat-header">
+              <!-- <img src="img/pexels-pavel-danilyuk-5998474.jpg"  alt="Doctor" width="90"> -->
+              <h6 style="font-size: 20px">Dr.Widyayanti</h6>
+            </div>
+            <div class="chat-body">
+              <!-- Chat messages go here -->
+              <div class="message receiver">
+                <img
+                  src="img/pateirn.jpg"
+                  class="mr-3"
+                  alt="Doctor"
+                  style="width: 10%; margin-right: 5%; border-radius: 50%"
+                />
+                <div>
+                  <p>
+                    Malam Dok, saya merasa pusing mual dan badan lemas sekali.
+                  </p>
+                </div>
+              </div>
+
+              <div
+                class="message sender"
+                style="
+                  display: flex;
+                  flex-direction: row-reverse;
+                  align-items: flex-start;
+                "
+              >
+                <div class="text-right" style="order: 1">
+                  <p>
+                    Hallo Kinanti, terima kasih sudah menghubungi saya. Sudah
+                    sejak kapan merasa seperti itu?
+                  </p>
+                </div>
+                <img
+                  src="img/pexels-pavel-danilyuk-5998474.jpg"
+                  class="mr-3"
+                  style="width: 10%; border-radius: 50%; margin-left: 2%"
+                />
+              </div>
+              <!-- Add more messages as needed -->
+            </div>
+            <div class="input-group">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="Tulis keluhan anda ..."
+              />
+              <div class="input-group-append">
+                <button
+                  class="btn"
+                  style="background-color: #5e95d7; color: #ffffff"
+                >
+                  Send
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- footer start -->
+    <footer>
+      <div class="row">
+        <div
+          class="col-md-2"
+          style="margin: 5%; margin-top: 100px; margin-right: 10px"
+        >
+          <div class="card-body text-white" style="margin-right: 10px">
+            <h2>Sehat<span style="font-weight: 700">24</span>Jam</h2>
+            <p class="text-white">
+              Sehat24Jam Menyediakan layanan 24 jam untuk Anda untuk membuat
+              keputusan kesehatan agar bisa hidup Bahagia
+            </p>
+          </div>
+        </div>
+        <div class="col-md-2" style="margin: 5%; margin-top: 100px">
+          <div class="card-body">
+            <h5>Detail</h5>
+            <a href="#">Ketentuan Pengguna</a><br />
+            <a href="#"> Kebijakan Privasi</a><br />
+            <a href="#">Syarat & Ketentuan</a><br />
+            <a href="layanan.html">Layanan</a><br />
+            <a href="kategori.html">Kategori</a><br />
+            <a href="chatdokter.html">Chat dokter</a><br />
+            <a href="dokter.html">Booking Dokter</a><br />
+          </div>
+        </div>
+        <div class="col-md-2" style="margin-top: 100px">
+          <div class="card-title text-white">
+            <h5>Addres</h5>
+            <p>Alamat : Jln. Diponegoro NO. 123, Kota Salatiga</p>
+            <h5>Email</h5>
+            <p>info@Sehat24Jam.com</p>
+            <h5>Phone</h5>
+            <p>Telepon : (123) 457-7890</p>
+          </div>
+          <h5>Follow Us</h5>
+          <ul class="list-unstyled list-inline">
+            <li class="list-inline-item mt-2">
+              <a href="#">
+                <img
+                  src="img/🦆 icon _facebook icon_.png"
+                  alt="Facebook"
+                  class="social-icon"
+                />
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a href="#">
+                <img
+                  src="img/🦆 icon _twitter icon_.png"
+                  alt="Twitter"
+                  class="social-icon"
+                />
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a href="#">
+                <img
+                  src="img/🦆 icon _instagram icon_.png"
+                  alt="Instagram"
+                  class="social-icon"
+                />
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-md-3" style="margin-top: 100px">
+          <h5>Contact</h5>
+          <div class="mb-3 opacity-75">
+            <label for="formGroupExampleInput" class="form-label"
+              >Username</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="formGroupExampleInput"
+              placeholder=""
+            />
+          </div>
+          <div class="mb-3 opacity-75">
+            <label for="formGroupExampleInput2" class="form-label">Email</label>
+            <input
+              type="text"
+              class="form-control"
+              id="formGroupExampleInput2"
+              placeholder=""
+            />
+          </div>
+          <div class="mb-3 form-floating opacity-75">
+            <textarea
+              class="form-control"
+              placeholder="Leave a comment here"
+              id="floatingTextarea2"
+              style="height: 100px"
+            ></textarea>
+            <label for="floatingTextarea2">Comments</label>
+          </div>
+          <button type="button" class="btn btn-outline-light">Success</button>
+        </div>
+        <p class="text-center text-white">
+          &copy; 2023 Sehat24Jam.com. Hak cipta dilindungi.
+        </p>
+      </div>
+    </footer>
+    <!-- footer end -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

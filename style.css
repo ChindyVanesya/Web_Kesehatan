@@ -1,0 +1,148 @@
+* {
+    font-family: 'Poppins', sans-serif;
+}
+/* 
+.banner{
+    background: url("bg.jpg")
+    no-repeat center center;
+    background-size: cover;
+    padding-top: 20%;
+    padding-bottom: 20%;
+    color: #1258ba;
+    backdrop-filter: blur(5px);
+     margin-bottom: 20px;
+} */
+.navbar-brand{
+    width: 50px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* margin-bottom: 20px; */
+  }
+  
+.top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Mengubah align-items ke center */
+    gap: 10px; /* Jarak antara elemen-elemen */
+    padding-top: 50px;
+  }
+  
+.text-card-container {
+    display: flex;
+    align-items: center; /* Mengatur agar elemen-elemen dalam satu baris */
+    gap: 10px; /* Jarak antara elemen-elemen dalam satu baris */
+  }
+  
+.text, .card {
+    text-align: left;
+  }
+  
+.img {
+    width: 50%; /* Lebar setengah dari parent */
+    text-align: right;
+  }
+  
+.img img {
+    width: 100%; /* Mengisi lebar parent */
+    max-width: 100%;
+  }
+  
+.display-1 {
+    color: #0047AB;
+    font-size: 40px;
+    font-family: 'Poppins', sans-serif;
+    display: inline-block;
+  }
+  
+  
+.btn.btn-outline-info {
+    background-color: #007BFF; /* Warna latar belakang biru (#007BFF) */
+    color: #FFFFFF; /* Warna teks putih */
+}
+
+
+
+nav {
+    margin-bottom: 30px; /* Atur jarak 20px antara nav dan elemen berikutnya */
+}
+
+.navbar{
+    background: #F5F5F5;
+    color: rgb(3, 15, 26);
+}
+
+.nav-item a{
+    color: #0047AB;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.article-description{
+    margin-left: 55px;
+    margin-bottom: 20px;
+    color: #0047AB;
+}
+
+.small-card {
+    width: 100px; /* Atur lebar sesuai kebutuhan */
+    height: auto; /* Atur tinggi otomatis agar sesuai proporsi */
+    margin-bottom: 100px;
+    
+}
+
+
+.full-width-image {
+    height: 100%; /* Atur tinggi gambar menjadi 100% */
+    width: 100%; /* Atur lebar gambar menjadi 100% */
+    object-fit: cover; /* Menggunakan object-fit untuk menjaga aspek gambar sesuai dengan area gambar */
+  }
+  
+.custom-cards {
+    margin: 0 auto; /* Mengatur margin horizontal menjadi "auto" untuk menengahkannya secara horizontal */
+    max-width: 1000px; /* Mengatur lebar maksimum kartu */
+    max-height: 100%; 
+    margin-left: 55px;
+  } 
+
+.custom-cards + .custom-cards {
+    margin-top: 20px; /* Atur jarak vertikal sesuai kebutuhan Anda */
+  }
+
+.card-body {
+    text-align: left; /* Mengatur teks menjadi rata kiri */
+  }
+  
+  .card-text small a{
+    position: absolute;
+    bottom: 30px; /* Untuk memberikan jarak kecil di atas garis bawah */
+    left: 350px;
+    right: 0;
+    
+}
+
+
+
+.card-img {
+    max-width: 100px; /* Sesuaikan lebar maksimum sesuai kebutuhan */
+    height: max-content;
+    margin-left: 3px;
+    display: flex;
+    justify-content: center; /* Mengatur posisi horizontal ke tengah */
+    align-items: center; /* Mengatur posisi vertikal ke tengah */
+
+}
+
+footer{
+    background-color: #F5F5F5;
+    color: rgb(3, 15, 26);
+}
+
+.social-icon {
+    width: 30px; /* Atur lebar sesuai dengan preferensi Anda */
+    height: 30px; /* Atur tinggi sesuai dengan preferensi Anda */
+}
+

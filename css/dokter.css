@@ -1,0 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* navbar start */
+.navbar-brand {
+  color: black;
+}
+.nav-item a {
+  font-weight: 500;
+  color: #000;
+}
+.nav-item a:hover {
+  color: #1c8098;
+}
+
+/* navbar end */
+
+/* hero strat */
+.hero .container {
+  /* background: #0c356a; */
+  position: absolute;
+  top: 20%;
+  left: 5%;
+  /* height: 50vh;
+  padding: 7rem;
+  display: flex; */
+  /* margin-bottom: 70px; */
+}
+
+/* hero end */
+
+.dokter .text-center .btn {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+
+.dokter .text-center .btn:hover {
+  background: #0d6efd;
+  border: 1px solid #9effc3;
+}
+
+/* footer */
+footer {
+  background: #1c8098;
+}
+footer .social-icon {
+  width: 30px; /* Atur lebar sesuai dengan preferensi Anda */
+  height: 30px; /* Atur tinggi sesuai dengan preferensi Anda */
+}
+
+footer a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+footer a:hover {
+  color: black;
+}
+footer h5 {
+  color: rgb(255, 255, 255);
+}
+footer span {
+  color: #000000;
+}

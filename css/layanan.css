@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* navbar start */
+.navbar-brand {
+  color: black;
+}
+.nav-item a {
+  font-weight: 500;
+  color: #000;
+}
+.nav-item a:hover {
+  color: #1c8098;
+}
+
+/* navbar end */
+
+#kesehatan {
+  background-color: #478dff;
+  /* margin-top: -1px; */
+}
+
+.card:hover {
+  background-color: #e2edff;
+  transition: background-color 0.3s;
+}
+
+#searc {
+  margin-top: 140px;
+}
+
+/* footer */
+footer {
+  background: #1c8098;
+}
+footer .social-icon {
+  width: 30px; /* Atur lebar sesuai dengan preferensi Anda */
+  height: 30px; /* Atur tinggi sesuai dengan preferensi Anda */
+}
+
+footer a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+footer h5 {
+  color: rgb(255, 255, 255);
+}
+footer span {
+  color: #000000;
+}
+.social-icon {
+  width: 30px; /* Atur lebar sesuai dengan preferensi Anda */
+  height: 30px; /* Atur tinggi sesuai dengan preferensi Anda */
+}
+.social-icon:hover {
+  /* background: #000; */
+  color: red;
+  transform: 2 ease;
+}
+
+.zoom .card {
+  position: relative;
+  overflow: hidden;
+}
+.zoom .card img {
+  transition: transform 0.3s ease; /* Animasi perubahan saat hover */
+}
+
+.zoom .card:hover img {
+  transform: scale(1.1); /* Mengubah ukuran gambar saat hover */
+}
+.zoom .hover-text {
+  color: rgb(0, 0, 0);
+  transition: transform 0.2s ease;
+}
+.zoom .hover-text:hover {
+  color: white;
+  transform: scale(1.1);
+  margin: 20px;
+}

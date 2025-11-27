@@ -1,0 +1,158 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* navbar start */
+.navbar-brand {
+  color: black;
+}
+.nav-item a {
+  font-weight: 500;
+  color: #000;
+}
+.nav-item a:hover {
+  color: #1c8098;
+}
+
+/* navbar end */
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-body {
+  text-align: justify; /* Mengatur teks menjadi rata kiri */
+}
+.card-title {
+  margin-top: 10%;
+  font-size: 22px;
+}
+.card-text {
+  margin-top: 10%;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+}
+
+.card-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.rounded-image {
+  border-radius: 10%;
+}
+
+.custom-card {
+  margin-left: 10%;
+  width: 550px;
+  background-image: url("/img/frut.jpg");
+  border-radius: 5% 5% 5% 5%;
+  /* overflow: hidden; */
+  background-size: cover; /* Atur gambar untuk mengisi seluruh elemen card */
+  background-position: center; /* Pusatkan gambar di elemen card */
+  height: 200px; /* Atur tinggi elemen card sesuai kebutuhan Anda */
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+.customs-card {
+  width: 550px;
+  background-image: url("/img/pace.jpg");
+  border-radius: 5% 5% 5% 5%;
+  overflow: hidden;
+  background-size: cover; /* Atur gambar untuk mengisi seluruh elemen card */
+  background-position: center; /* Pusatkan gambar di elemen card */
+  margin-top: 100px;
+  height: 200px; /* Atur tinggi elemen card sesuai kebutuhan Anda */
+  color: rgb(99, 37, 37); /* Ubah warna teks jika perlu */
+  margin-bottom: 50px;
+}
+
+.card-texts {
+  width: 50%;
+  margin-top: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  text-align: right;
+  margin-left: 50%;
+  color: rgb(239, 241, 234); /* Ubah warna teks jika perlu */
+}
+.cards-text {
+  width: 50%;
+  margin-top: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  text-align: left;
+  margin-right: 50%;
+  color: rgb(139, 132, 44);
+}
+.card-titles {
+  margin-top: 20px;
+  text-align: right;
+  color: rgb(243, 235, 235); /* Ubah wasrna teks jika perlu */
+}
+.cards-title {
+  margin-top: 20px;
+  text-align: left;
+  color: rgb(139, 132, 44); /* Ubah warna teks jika perlu */
+}
+
+.iklan {
+  margin-bottom: 10%;
+  margin-top: 10%;
+}
+
+.iklan .hover-text p {
+  font-size: 16px;
+  color: rgb(139, 132, 44);
+}
+
+.iklan .hover-text h5 {
+  text-align: start;
+  color: rgb(139, 132, 44);
+}
+.iklan .hover-text1 h5 {
+  text-align: end;
+  color: rgb(99, 37, 37);
+}
+.iklan .hover-text,
+.hover-text1 {
+  margin-top: -10%;
+}
+.iklan .hover-text1 .card-text {
+  text-align: end;
+  width: 50%;
+}
+
+.iklan .hover-text1 p {
+  text-align: end;
+  font-size: 16px;
+  color: rgb(99, 37, 37);
+}
+.iklan .card-img {
+  height: 200px;
+}
+/* footer */
+footer {
+  background: #1c8098;
+}
+footer .social-icon {
+  width: 30px; /* Atur lebar sesuai dengan preferensi Anda */
+  height: 30px; /* Atur tinggi sesuai dengan preferensi Anda */
+}
+
+footer a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+footer h5 {
+  color: rgb(255, 255, 255);
+}
+footer span {
+  color: #000000;
+}

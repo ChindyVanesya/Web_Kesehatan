@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BOOKING</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="tes.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar start -->
+    <nav
+    class="navbar navbar-expand-md fixed-top"
+    style="background: rgba(255, 255, 255, 0.363)"
+  >
+    <div class="container">
+      <a class="navbar-brand text-black fs-3" href="Home.html">
+        <img
+          src="img/logo.png"
+          alt=""
+          width="50"
+          height="50"
+          class="d-inline-block"
+        />
+        Sehat24Jam
+      </a>
+
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse " id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-5">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#"></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="Booking.html">Booking Dokter</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link btn  dropdown-toggle w-50" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+              Layanan
+            </a>
+            
+  <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+    <li><a class="dropdown-item" href="layanan.html">Layanan</a></li>
+    <li><a class="dropdown-item" href="kategori.html">Kategori</a></li>
+    <li><a class="dropdown-item" href="lisrdokter.html">Jadwal Dokter</a></li>
+  </ul>
+          </li>
+        
+          <li class="nav-item dropdown">
+            <a class="nav-link" href="tentangkami.html">Tentang kami</a>
+          </li>
+        </ul>
+        <form class="d-flex ms-5">
+          <input
+            class="form-control me-2"
+            type="search"
+            placeholder="Search"
+            aria-label="Search"
+          />
+          <button class="btn btn-outline-dark" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+    <!-- Navbar end -->
+
+    <!-- floting button start -->
+    <div class="floting">
+      <div class="row">
+        <div class="col">
+          <img src="img/🦆 icon _Whatsapp_.png" alt="" />
+        </div>
+      </div>
+    </div>
+    <!-- floting button end -->
+
+    <!-- search start -->
+    <section id="cardtengah">
+      <div class="hero">
+        <div class="row">
+          <h2 class="mb-5">Buat Janji dengan Dokter mudah dan cepat</h2>
+          <div class="col-md-8">
+            <div class="row">
+              <div class="col ">
+                <input
+                  type="text"
+                  class="form-control fs-5 "
+                  placeholder="Temukan Lokasi Anda"
+                  aria-label="lokasi"
+                />
+              </div>
+              <!-- </div> -->
+              <div class="col-md-5">
+
+                <div class="dropdown">
+  <a class="btn btn-light dropdown-toggle w-50 fs-5" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
+    Layanan
+  </a>
+
+  <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+    <li><a class="dropdown-item" href="TR2.html">Layanan Kesehatan Reproduksi</a></li>
+    <li><a class="dropdown-item" href="#">Layanan Penyakit kronis</a></li>
+    <li><a class="dropdown-item" href="#">Layanan Kesehatan Gigi</a></li>
+    <li><a class="dropdown-item" href="#">Layanan Kesehatan Gizi</a></li>
+    <li><a class="dropdown-item" href="#">Layanan Pemeriksaan Lansia</a></li>
+        <li><a class="dropdown-item" href="#">Layanan kesehatan mental dan konseling</a></li>
+        <li><a class="dropdown-item" href="#">Layanan Kesehatan Mata</a></li>
+        <li><a class="dropdown-item" href="#">Layanan rehabilitasi Fisik</a></li>
+      </ul>
+    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <img src="img/Group 31.png" alt="" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Card start -->
+        <br /><br /><br /><br /><br /><br />
+          <div class="container">
+        <h2 class="fw-bold">Spesialis Dokter</h2><hr>
+        <div class="row">
+          <div class="col-md-9">
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="img/2.png" class="img-fluid rounded-start" alt="..." />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Dr. Mark</h5>
+                    <p class="card-text">Layanan penyakit Kronis</p>
+                    <p class="card-text">
+                      <small class="text-body-secondary"
+                        ><i class="bi bi-geo-alt"></i>Jl. Osamaliki No.26 A,
+                        Mangunsari, Kec. Sidomukti, Kota Salatiga, Jawa Tengah
+                        50714</small
+                      >
+                      <br />
+                      <small class="text-body-secondary"
+                        ><i class="bi bi-currency-dollar"></i>Harga
+                        Rp.50.000</small
+                      ><hr>
+                      
+                      <i class="bi bi-calendar-week"></i><a href="lisrdokter.html" class="text-decoration-none m-3 text-black">Jadwal Dokter</a>
+                      <br /> <button type="button" class="btn btn-outline-primary float-end" data-toggle="modal" data-target="#exampleModal">
+                        Buat Janji Temu
+                       </button>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="img/1.png" class="img-fluid rounded-start" alt="..." />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Dr. Felisca Novelia</h5>
+                    <p class="card-text">Layanan kesehatan Reproduksi</p>
+                    <p class="card-text">
+                      <small class="text-body-secondary"
+                        ><i class="bi bi-geo-alt"></i>Jl. Osamaliki No.26 A,
+                        Mangunsari, Kec. Sidomukti, Kota Salatiga, Jawa Tengah
+                        50714</small
+                      >
+                      <br />
+                      <small class="text-body-secondary"
+                        ><i class="bi bi-currency-dollar"></i>Harga
+                        Rp.50.000</small
+                      >
+                      <hr>
+                      <i class="bi bi-calendar-week"></i><a href="lisrdokter.html" class="text-decoration-none m-3 text-black">Jadwal Dokter</a>
+                    
+                      <br />
+                      <button type="button" class="btn btn-outline-primary float-end" data-toggle="modal" data-target="#exampleModal">
+                       Buat Janji Temu
+                      </button>
+                    </p>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-4">
+                  <img src="img/3.png" class="img-fluid rounded-start" alt="..." />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Dr. Olla</h5>
+                    <p class="card-text">Layanan Kesehatan Gigi</p>
+                    <p class="card-text">
+                      <small class="text-body-secondary"
+                        ><i class="bi bi-geo-alt"></i>Jl. Osamaliki No.26 A,
+                        Mangunsari, Kec. Sidomukti, Kota Salatiga, Jawa Tengah
+                        50714</small
+                      >
+                      <br />
+                      <small class="text-body-secondary"
+                        ><i class="bi bi-currency-dollar"></i>Harga
+                        Rp.50.000</small
+                      >
+                      <hr>
+                        <i class="bi bi-calendar-week"></i><a href="lisrdokter.html" class="text-decoration-none m-3 text-black">Jadwal Dokter</a>
+                    
+                    
+                      <br />
+                      <button type="button" class="btn btn-outline-primary float-end" data-toggle="modal" data-target="#exampleModal">
+                       Buat Janji Temu
+                      </button>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-1">
+            <div class="card" style="width: 18rem">
+              <div class="card-body text-center">
+                <h4 class="card-title">Ingin Bertanya?</h4>
+                <p class="card-text">Silahkan bertanya kepada Dokter</p>
+                <a href="#" class="btn btn-primary">Tanya Dokter</a>
+              </div>
+            </div>
+            <br />
+            <!-- bagian Poster -->
+            <div class="card" style="width: 18rem">
+              <div
+                id="carouselExampleFade"
+                class="carousel slide carousel-fade"
+                data-bs-ride="carousel"
+              >
+                <div class="carousel-inner">
+                  <div class="carousel-item active">
+                    <img src="img/susu.webp" class="d-block w-100" alt="..." />
+                  </div>
+                  <div class="carousel-item active">
+                    <img src="img/pb.png" class="d-block w-100" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="img/akua.webp" class="d-block w-100" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="img/diabetes.webp" class="d-block w-100" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="img/pg.webp" class="d-block w-100" alt="..." />
+                  </div>
+                  <div class="carousel-item">
+                    <img src="img/health.webp" class="d-block w-100" alt="..." />
+                  </div>
+                </div>
+                <button
+                  class="carousel-control-prev"
+                  type="button"
+                  data-bs-target="#carouselExampleFade"
+                  data-bs-slide="prev"
+                >
+                  <span
+                    class="carousel-control-prev-icon"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button
+                  class="carousel-control-next"
+                  type="button"
+                  data-bs-target="#carouselExampleFade"
+                  data-bs-slide="next"
+                >
+                  <span
+                    class="carousel-control-next-icon"
+                    aria-hidden="true"
+                  ></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+     
+    </section>
+    <!-- card end -->
+
+    
+    <!-- card dokter terbaik start -->
+    <div class="container" style="margin: 10rem 5%; color: #000">
+      <h2 class="text-center fw-bold">Dokter Terbaik</h2><hr><br>
+      <div class="row">
+        <div class="col">
+          <div class="row row-cols-1 row-cols-md-4">
+            <div class="col mb-4">
+              <div class="card h-100 border-opacity-10 shadow c">
+                <img src="img/dokter1.png" class="card-img-top w-100" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title">Prof. Regi Frans</h5>
+                  <p class="card-text"><img src="img/🦆 icon _Stethoscope_.png" alt="" width="20">
+                    Ahli Bedah
+                  </p>
+                  <div class=" text-center">
+                    <a href="#dokter1" class="text-decoration-none text-dark btn btn-outline-primary">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col mb-4">
+              <div class="card h-100 border-opacity-10 shadow">
+                <img src="img/dokter2.png" class="card-img-top w-100" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title">Prof. P. Saragi</h5>
+                  <p class="card-text">
+                    <img src="img/🦆 icon _Stethoscope_.png" alt="" width="20">
+                    Spesialis kanker
+                  </p>
+                  <div class=" text-center">
+                    <a href="#dokter1" class="text-decoration-none text-dark btn btn-outline-primary">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col mb-4">
+              <div class="card h-100 border-opacity-10 shadow">
+                <img src="img/dokter3.png" class="card-img-top w-100" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title">Dr. Rina Tambunan</h5>
+                  <p class="card-text">
+                    <img src="img/🦆 icon _Stethoscope_.png" alt="" width="20">
+                   Psikiater
+                  </p>
+                  <div class=" text-center">
+                    <a href="#" class="text-decoration-none text-dark btn btn-outline-primary">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col mb-4">
+              <div class="card h-100 border-opacity-10 shadow">
+                <img src="img/dokter4.png" class="card-img-top w-100" alt="..." />
+                <div class="card-body">
+                  <h5 class="card-title">Prof. Pramudhita</h5>
+                  <p class="card-text"><img src="img/🦆 icon _Stethoscope_.png" alt="" width="20">
+                 Ahli Gizi
+                  </p>
+                  <div class=" text-center">
+                    <a href="#" class="text-decoration-none text-dark btn btn-outline-primary">Baca Selengkapnya</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- card dokter terbaik end -->
+
+
+    <!-- input data start -->
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Formulir</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="card-body">
+          <div class="row g-3">
+            <div class="col">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="First name"
+                aria-label="First name"
+              />
+            </div>
+            <div class="col">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="No Telepon"
+                aria-label="Last name"
+              />
+            </div>
+          </div>
+
+          <div class="row g-3">
+            <div class="col"><br>
+              <label for=""
+                ><i class="bi bi-clock"></i> Jam  <br
+              /></label>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="flexRadioDefault"
+                  id="flexRadioDefault1"
+                />
+                <label class="form-check-label" for="flexRadioDefault1">
+                  <i class="bi bi-cloud-sun-fill"></i> Pagi
+                  <span>09:00 - 12:00</span>
+                </label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="radio"
+                  name="flexRadioDefault"
+                  id="flexRadioDefault1"
+                />
+                <label class="form-check-label" for="flexRadioDefault1">
+                  <i class="bi bi-brightness-high-fill"></i> Siang
+                  <span> 14:00 - 16:00 </span>
+                </label>
+              </div>
+            </div>
+            <div class="col"><br>
+              <label for=""
+                ><i class="bi bi-person-arms-up"></i>Menyediakan
+                Untuk</label
+              >
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  value=""
+                  id="flexCheckDefault"
+                />
+                <label class="form-check-label" for="flexCheckDefault">
+                  Dewasa
+                </label>
+              </div>
+              <div class="form-check">
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  value=""
+                  id="flexCheckDefault"
+                />
+                <label class="form-check-label" for="flexCheckDefault">
+                  Anak - anak
+                </label>
+              </div>
+            </div>
+            
+          </div>
+          <div class="col m-3">
+            <label for="" class="m-2">Atur Janji Temu Dokter</label>
+            <input
+              type="date"
+              class="form-control mb-3"
+              placeholder="First name"
+              aria-label="First name"
+            />
+            <br />
+          </div>
+        </div>
+
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Batal</button>
+        <button type="button" class="btn btn-primary">Simpan</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+<!-- detail dokter start -->
+<section class="container" id="dokter1">
+  <div class="row">
+    <div class="col">
+      <div class="col-md-4 w-75  ">
+        <div class="card mb-4 justify-content-center border-0">
+          <div class="row g-0">
+            <div class="col-md-4 text-center mt-2">
+              <img
+                src="img/unsplash_eyMWJKHryic.png"
+                class="rounded-circle"
+                alt="..."
+                width="200"
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h4 class="card-title text-primary">Prof. Frans</h4>
+<hr>
+                <p class="card-text">
+                  <small class="text-muted fs-5"
+                    >Seorang dokter yang profesional dan juga mempunyai banyak pengalaman di bidang Ahli Bedah. Dirinya dapat memberikan berbagai layanan kesehatan secara lengkap. Mulai dari tindakan pemeriksaan awal, konsultasi perawatan, memberikan obat atau farmasi, serta tindakan medis yang diperlukan untuk kasus kompleks.
+                  </small>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card mb-4 justify-content-center border-0">
+          <div class="row g-0">
+            <div class="col-md-4 text-center mt-2">
+              <img
+                src="img/dokter2copy.png"
+                class="rounded-circle"
+                alt="..."
+                width="200"
+              />
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h4 class="card-title text-primary">Prof. P. Saragi</h4>
+<hr>
+                <p class="card-text">
+                  <small class="text-muted fs-5"
+                    >Seorang dokter yang profesional dan juga mempunyai banyak pengalaman di bidang spesialisasi Kanker. Dirinya dapat memberikan berbagai layanan kesehatan secara lengkap. Mulai dari tindakan pemeriksaan awal, konsultasi perawatan, memberikan obat atau farmasi, serta tindakan medis yang diperlukan untuk kasus kompleks.
+                  </small>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- detail dokter end -->
+
+
+
+
+    <!-- footer start -->
+    <footer class="justify-content-center py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 ms-md-auto">
+            <h5>Informasi</h5>
+
+            <a href="#" class="text-decoration-none info-hover"
+              >ketentuan pengguna</a
+            ><br />
+            <a href="#" class="text-decoration-none info-hover"
+              >Kebijakan Privasi</a
+            ><br />
+            <a href="#" class="text-decoration-none info-hover"
+              >Syarat & Ketentuan</a
+            >
+          </div>
+          <div class="col-md-4 text-black">
+            <h5>Sosial Media</h5>
+
+            <ul class="list-unstyled list-inline">
+              <!-- <li>Temukan kami dalam</li> -->
+              <li class="list-inline-item mt-2">
+                <a href="#">
+                  <img
+                    src="img/🦆 icon _facebook icon_.png"
+                    alt="Facebook"
+                    class="social-icon"
+                  />
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#">
+                  <img
+                    src="img/🦆 icon _twitter icon_.png"
+                    alt="Twitter"
+                    class="social-icon"
+                  />
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#">
+                  <img
+                    src="img/🦆 icon _instagram icon_.png"
+                    alt="Instagram"
+                    class="social-icon"
+                  />
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#">
+                  <img
+                    src="img/🦆 icon _tiktok_.png"
+                    alt="tiktok"
+                    class="social-icon"
+                  />
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-3 text-black">
+            <h5>Tentang Kami</h5>
+            <ul class="list-unstyled">
+              <li>
+                <i class="bi bi-geo-alt-fill"></i> Alamat: Jl. Diponegoro No.
+                123, Kota Salatiga
+              </li>
+              <li><i class="bi bi-envelope"></i> Email: info@Sehat24Jam.com</li>
+              <li><i class="bi bi-telephone"></i> Telepon: (123) 456-7890</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="text-center">&copy; 2023 MedicalHub. Hak cipta dilindungi.</p>
+    </footer>
+    <!-- footer End -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

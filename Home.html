@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <!-- <link rel="stylesheet" href="bootstrap-5.0.2-dist/css/bootstrap.min.css" /> -->
+
+    <link rel="stylesheet" href="tes.css" />
+    <title>Home</title>
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-md fixed-top"
+      style="background: rgba(255, 255, 255, 0.363)"
+    >
+      <div class="container">
+        <a class="navbar-brand text-black fs-3" href="Home.html">
+          <img
+            src="img/logo.png"
+            alt=""
+            width="50"
+            height="50"
+            class="d-inline-block"
+          />
+          Sehat24Jam
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-5">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#"></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="Booking.html">Booking Dokter</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle w-50"
+                href="#"
+                role="button"
+                id="dropdownMenuLink"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Layanan
+              </a>
+
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                <li>
+                  <a class="dropdown-item" href="layanan.html">Layanan</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="kategori.html">Kategori</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="lisrdokter.html"
+                    >Jadwal Dokter</a
+                  >
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="tentangkami.html">Tentang kami</a>
+            </li>
+          </ul>
+          <form class="d-flex ms-5">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-dark" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!-- home start -->
+
+    <div class="containe py-3" style="height: 105vh">
+      <div class="row m-5 align-items-center py-5">
+        <div class="col-md-6 m-5">
+          <h1 class="display-3 text-white md-3">Ayo! Periksa Kesehatan Anda</h1>
+          <div id="typing"><span>Mulai Sekarang</span></div>
+          <div id="line">|</div>
+        </div>
+        <!-- 
+        <div class="col-md-6 overflow-hidden md-3">
+          <img src="img/Group 11.png" class="img-fluid" alt="" width="500" />
+        </div> -->
+      </div>
+    </div>
+
+    <!-- Home end -->
+
+    <!-- card kate dan laya start -->
+    <div
+      class="container"
+      style="position: absolute; bottom: 1px; top: 90%; left: 0; right: 0"
+    >
+      <div class="row justify-content-center">
+        <div class="col-md-3">
+          <div
+            class="card text-center border-opacity-10 shadow p-3 mb-5 bg-body rounded-5"
+          >
+            <a href="layanan.html"
+              ><img src="img/new1.jpg" class="mx-auto" alt="" width="200"
+            /></a>
+
+            <a href="layanan.html" class="text-decoration-none text-dark fs-3"
+              >Layanan</a
+            >
+          </div>
+        </div>
+        <div class="col-md-3" style="margin-left: 40px">
+          <div
+            class="card text-center border-opacity-10 shadow p-3 mb-5 bg-body rounded-5"
+          >
+            <a href="kategori.html">
+              <img src="img/new2.jpg" class="mx-auto" alt="" width="200"
+            /></a>
+            <a
+              href="kategori.html "
+              class="text-decoration-none text-dark fs-3"
+            >
+              Kategori</a
+            >
+          </div>
+        </div>
+        <div class="col-md-3" style="margin-left: 40px">
+          <div
+            class="card text-center border-opacity-10 shadow p-3 mb-5 bg-body rounded-5"
+          >
+            <a href="lisrdokter.html"
+              ><img src="img/new3.jpg" class="mx-auto" alt="" width="200"
+            /></a>
+            <a
+              href="lisrdokter.html"
+              class="text-decoration-none text-dark fs-3"
+              >Jadwal</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- artikel start -->
+
+    <div class="container" style="margin-top: 20%; color: #000">
+      <h2>Artikel Kesehatan Terkini</h2>
+      <div class="row">
+        <div class="col">
+          <div class="row row-cols-1 row-cols-md-4">
+            <div class="col mb-4">
+              <div class="card h-100 border-opacity-10 shadow">
+                <img
+                  src="img/sakit perut.jpg"
+                  class="card-img-top w-100"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <a href="#" class="text-decoration-none text-black">
+                    <h5 class="card-title fw-medium hover-text">
+                      Mitos dan Fakta seputar Sakit Perut
+                    </h5>
+                  </a>
+                  <p class="card-text">
+                    Bongkar mitos umum tentang sakit perut dan temukan fakta di
+                    baliknya. Bongkar mitos umum tentang sakit perut dan temukan
+                    fakta di baliknya. Bongkar mitos umum tentang sakit perut
+                    dan temukan fakta di baliknya.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col mb-4">
+              <div class="card h-100 border-opacity-10 shadow">
+                <img
+                  src="img/presiden.jpeg"
+                  class="card-img-top w-100"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <a href="#" class="text-decoration-none text-black">
+                    <h5 class="card-title fw-medium hover-text">
+                      Presiden Ground Breaking Rumah Sakit Kedua di IKN,
+                      Ditarget Rampung Pertengahan Tahun 2024
+                    </h5>
+                  </a>
+                  <p class="card-text">
+                    Penajam Paser Utara, 1 November 2023 Presiden Joko Widodo
+                    didampingi Menteri Kesehatan Budi G. Sadikin meletakkan batu
+                    pertama (ground breaking)...
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col mb-4">
+              <div class="card h-100 border-opacity-10 shadow">
+                <img
+                  src="img/cacar.jpeg"
+                  class="card-img-top w-100"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <a href="#" class="text-decoration-none text-black">
+                    <h5 class="card-title fw-medium hover-text">
+                      Penyakit Cacar Monyet (Monkeypox) dan yang Perlu Kita Tahu
+                      Tentangnya
+                    </h5></a
+                  >
+
+                  <p class="card-text">
+                    Cacar monyet adalah penyakit zoonosis langka yang disebabkan
+                    oleh infeksi virus monkeypox. Virus cacar monyet termasuk
+                    dalam genus Orthopoxvirus dalam famili Poxviridae..
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col mb-4">
+              <div class="card h-100 border-opacity-10 shadow">
+                <img
+                  src="img/cornea.webp"
+                  class="card-img-top w-100"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <a href="#" class="text-decoration-none text-black">
+                    <h5 class="card-title fw-medium hover-text">
+                      2 Penyakit Penyebab Gangguan Penglihatan pada Usia Lanjut
+                      dan Penderita Diabetes
+                    </h5>
+                  </a>
+                  <p class="card-text">
+                    Gangguan penglihatan banyak diderita orang di seluruh dunia.
+                    Namun, seringkali diabaikan pengobatannya, padahal bisa jadi
+                    masalah serius...
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col mb-4">
+              <div class="card h-100 border-opacity-10 shadow">
+                <img src="img/batuk.jpg" class="card-img-top w-100" alt="..." />
+                <div class="card-body">
+                  <a href="#" class="text-decoration-none text-black">
+                    <h5 class="card-title fw-medium hover-text">
+                      8 Cara Menghilangkan batuk Berdahak saat Musim Pancaroba
+                    </h5>
+                  </a>
+                  <p class="card-text">
+                    Batuk berdahak rentan terjadi saat musim pancaroba. Untuk
+                    mengatasinya, ada beragam cara menghilangkan batuk berdahak
+                    dengan cepat...
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="col mb-4">
+              <div class="card h-100 border-opacity-10 shadow">
+                <img
+                  src="img/menkes.jpg"
+                  class="card-img-top w-100"
+                  alt="..."
+                />
+                <div class="card-body">
+                  <a href="#" class="text-decoration-none text-black">
+                    <h5 class="card-title fw-medium hover-text">
+                      Menkes Instruksikan Percepatan Produksi Dokter Spesialis
+                    </h5>
+                  </a>
+
+                  <p class="card-text">
+                    Jakarta, 3 November 2023 Menteri Kesehatan Budi G. Sadikin
+                    ungkapkan pentingnya dilakukan transformasi Sumber Daya
+                    Manusia Kesehatan untuk memastikan terpenuhinya...
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col mb-4">
+              <button
+                class="btn btn-outline-secondary shadow border-0"
+                style="margin: 60% 30%; border-radius: 50%"
+              >
+                <img
+                  src="img/🦆 icon _arrow forward outline_.png"
+                  alt=""
+                  width="30"
+                  height="40"
+                />
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="container"
+      style="margin-top: 7%; width: 100%; margin-right: 12%"
+    >
+      <div class="card m-5 custom-cards" style="border: none">
+        <div class="row">
+          <div class="col-md-6">
+            <div class="card-body justify-content-center">
+              <h4 class="card-title" style="font-size: 26px; color: #0c356a">
+                <b> Stres Jangka Panjang bisa Ganggu Kesehatanmu</b>
+              </h4>
+              <p
+                class="card-text"
+                style="margin-top: 10%; font-size: 18px; text-align: justify"
+              >
+                Berbagai situasi atau peristiwa kehidupan dapat menimbulkan
+                stres. Ketika kita mendapati pengalaman baru, kita dapat merasa
+                lebih stres daripada biasanya. Stres tidak dapat dihilangkan,
+                tapi kita mengatasi stres dengan cara yang berbeda-beda.
+              </p>
+              <p class="card-text">
+                <small class="text-body-secondary">
+                  <!-- <a href="#selengkapnya" >Baca Selengkapnya</a> -->
+                </small>
+              </p>
+            </div>
+          </div>
+          <div class="col-md-3" style="width: 50%">
+            <img src="img/stress.jpg" class="" alt="..." />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container" style="margin-top: 5%; margin-bottom: 5%">
+      <div
+        class="card mb-3"
+        style="
+          width: 100%;
+          height: 40%;
+          border: 1;
+          border: 0;
+          border-radius: 1%;
+        "
+      >
+        <div class="row g-0">
+          <div class="col-md-4">
+            <div class="card-body">
+              <img
+                src="/img/cardiogram.jpg"
+                alt=""
+                style="
+                  margin-left: 30%;
+                  align-items: center;
+                  width: 30%;
+                  margin-bottom: 5px;
+                  color: #0c356a;
+                "
+              />
+              <h5
+                class="card-title"
+                style="font-size: 25px; text-align: center; margin-bottom: 10px"
+              >
+                Kesehatan Terpercaya
+              </h5>
+              <p
+                class="card-texts"
+                style="
+                  margin-left: 5%;
+                  font-size: 20px;
+                  text-align: center;
+                  font-size: 16px;
+                  margin-bottom: 5%;
+                "
+              >
+                Dipercayai dan telah dipakai oleh lebih dari 1jt orang dengan
+                berbagai latar belakang
+              </p>
+              <a
+                href="#selengkapnya"
+                style="margin-left: 25%; color: #0c356a; text-decoration: none"
+                ><b>Read more ></b></a
+              >
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card-body">
+              <img
+                src="/img/drugs.jpg"
+                alt=""
+                style="
+                  margin-left: 30%;
+                  width: 30%;
+                  margin-bottom: 5px;
+                  color: #0c356a;
+                "
+              />
+              <h5
+                class="card-title"
+                style="
+                  margin-left: 4%;
+                  font-size: 25px;
+                  margin-bottom: 10px;
+                  text-align: center;
+                "
+              >
+                Fasilitas Lengkap
+              </h5>
+              <p
+                class="card-texts"
+                style="
+                  margin-left: 3%;
+                  font-size: 20px;
+                  text-align: center;
+                  font-size: 16px;
+                  margin-bottom: 5%;
+                "
+              >
+                Berbagai fasilitas dengan dukungan teknologi terbaru yang
+                memberikan kenyamanan
+              </p>
+              <a
+                href="#selengkapnya"
+                style="margin-left: 30%; color: #0c356a; text-decoration: none"
+                ><b>Read more ></b></a
+              >
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card-body">
+              <img
+                src="/img/emergency-ambulance.jpg"
+                alt=""
+                style="
+                  margin-left: 25%;
+                  width: 30%;
+                  margin-bottom: 5px;
+                  color: #0c356a;
+                "
+              />
+              <h5
+                class="card-title"
+                style="
+                  margin-right: 3%;
+                  font-size: 25px;
+                  margin-bottom: 10px;
+                  text-align: center;
+                "
+              >
+                Layanan Darurat 24 jam
+              </h5>
+              <p
+                class="card-texts"
+                style="
+                  margin-right: 5%;
+                  font-size: 20px;
+                  text-align: center;
+                  font-size: 16px;
+                  margin-bottom: 5%;
+                "
+              >
+                Memberikan layanan 24 jam untuk hadir dalam setiap kondisi dan
+                situasi
+              </p>
+              <a
+                href="#selengkapnya"
+                style="margin-left: 20%; color: #0c356a; text-decoration: none"
+                ><b>Read more ></b></a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- tes 2 -->
+
+    <div
+      class="card mb-3"
+      style="
+        width: 80%;
+        margin-left: 10%;
+        height: 40%;
+        border: 0;
+        margin-top: 5%;
+      "
+    >
+      <div class="row g-0">
+        <div class="col-md-5" style="align-items: center">
+          <img src="img/doctor1.jpg" alt="" style="width: 80%" />
+        </div>
+        <div class="col-md-7">
+          <div class="card-body">
+            <!-- <img src="circle.png" alt="" style="float: left; margin-right: 10px; width:5%; margin-left: 10%;">
+          <p class="card-title" style="display: inline;float: left; text-align: left; font-size: 25px; margin-bottom: 20px;">Klinik</p> -->
+            <h4
+              style="
+                clear: both;
+                margin-left: 100px;
+                font-size: 35px;
+                color: #0c356a;
+              "
+            >
+              <b>Cek dan Periksa Kesehatan Tubuh Keluarga</b>
+            </h4>
+            <p
+              class="card-texts"
+              style="
+                clear: both;
+                margin-left: 17%;
+                font-size: 18px;
+                text-align: left;
+                text-align: justify;
+              "
+            >
+              Periksa kesehatan keluarga Anda secara rutin, hal ini membantu
+              menjaga kondisi tubuh serta mendeteksi masalah kesehatan yang
+              mungkin tidak terlihat pada awalnya.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- artikel end -->
+
+    <!-- footer start -->
+    <footer class="justify-content-center py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 ms-md-auto">
+            <h5>Informasi</h5>
+
+            <a href="#" class="text-decoration-none info-hover"
+              >ketentuan pengguna</a
+            ><br />
+            <a href="#" class="text-decoration-none info-hover"
+              >Kebijakan Privasi</a
+            ><br />
+            <a href="#" class="text-decoration-none info-hover"
+              >Syarat & Ketentuan</a
+            >
+          </div>
+          <div class="col-md-4 text-black">
+            <h5>Sosial Media</h5>
+
+            <ul class="list-unstyled list-inline">
+              <!-- <li>Temukan kami dalam</li> -->
+              <li class="list-inline-item mt-2">
+                <a href="#">
+                  <img
+                    src="img/🦆 icon _facebook icon_.png"
+                    alt="Facebook"
+                    class="social-icon"
+                  />
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#">
+                  <img
+                    src="img/🦆 icon _twitter icon_.png"
+                    alt="Twitter"
+                    class="social-icon"
+                  />
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#">
+                  <img
+                    src="img/🦆 icon _instagram icon_.png"
+                    alt="Instagram"
+                    class="social-icon"
+                  />
+                </a>
+              </li>
+              <li class="list-inline-item">
+                <a href="#">
+                  <img
+                    src="img/🦆 icon _tiktok_.png"
+                    alt="tiktok"
+                    class="social-icon"
+                  />
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-3 text-black">
+            <h5>Tentang Kami</h5>
+            <ul class="list-unstyled">
+              <li>
+                <i class="bi bi-geo-alt-fill"></i> Alamat: Jl. Diponegoro No.
+                123, Kota Salatiga
+              </li>
+              <li><i class="bi bi-envelope"></i> Email: info@Sehat24Jam.com</li>
+              <li><i class="bi bi-telephone"></i> Telepon: (123) 456-7890</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="text-center">
+        &copy; 2023 Sehat24Jam.com. Hak cipta dilindungi.
+      </p>
+    </footer>
+
+    <!-- footer end -->
+
+    <script
+      src="bootstrap-5.0.2-dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

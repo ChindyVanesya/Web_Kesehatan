@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  /* background: #edf5ff; */
+  background: #fff;
+}
+.hero {
+  background: #0c356a;
+  /* background: #7caeffd7; */
+  height: 50vh;
+  padding: 7rem;
+  display: flex;
+  /* margin-bottom: 70px; */
+}
+.navbar-brand {
+  width: 50px;
+  color: black;
+}
+nav {
+  margin-bottom: 30px; /* Atur jarak 20px antara nav dan elemen berikutnya */
+}
+
+.navbar {
+  /* background: #ffffff; */
+  background: #232f3e;
+}
+
+.nav-item a {
+  color: #000;
+  /* font-family: "Poppins", sans-serif; */
+}
+.nav-item a:hover {
+  color: white;
+}
+.row h2 {
+  color: white;
+}
+
+.containe {
+  background-image: url(img/bg2.png);
+}
+
+.card-header {
+  background: #4ccd59;
+}
+#data {
+  /* background: #c7dcfd; */
+  /* background: #7caeffd7; */
+  /* margin-top: -1px; */
+  margin: 50px 0px;
+  padding: 5rem;
+}
+footer {
+  background-color: #0c356a;
+  color: rgb(3, 15, 26);
+}
+
+.social-icon {
+  width: 30px; /* Atur lebar sesuai dengan preferensi Anda */
+  height: 30px; /* Atur tinggi sesuai dengan preferensi Anda */
+}
+
+.floting {
+  position: fixed;
+  width: 120px;
+  height: 120px;
+  bottom: 0px;
+  right: 0;
+  z-index: 9999;
+}
+
+.floting .col img {
+  width: 60%;
+  height: 60px;
+  border-radius: 50px;
+}
+
+.card-img {
+  width: 50%;
+}
+.card:hover {
+  /* background: #d1d4f8; */
+  border: 0.5px solid rgb(150, 150, 150);
+}
+
+.hover-text:hover {
+  color: blue;
+}
+.info-hover:hover {
+  color: white;
+}
+.info-hover {
+  color: black;
+}
+
+.from-control {
+  color: #000;
+}
+
+#typing span {
+  width: 0ch;
+  color: white;
+  float: left;
+  font-weight: bold;
+  font-size: 40px;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: typing 3s steps(22) 0.5s infinite;
+}
+#typing span {
+  color: #fb8c00;
+}
+#line {
+  float: left;
+  color: white;
+  font-size: 40px;
+  animation: crow 0.5s linear 0s infinite;
+}
+@keyframes typing {
+  from {
+    width: 1ch;
+  }
+  to {
+    width: 14.5ch;
+  }
+}
+@keyframes crow {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 2;
+  }
+}

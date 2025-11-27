@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.table {
+  margin: 10px;
+}
+.card:hover {
+  background: #4f92fd;
+}
+
+.navbar-brand {
+  width: 50px;
+  color: black;
+}
+nav {
+  margin-bottom: 30px; /* Atur jarak 20px antara nav dan elemen berikutnya */
+  border-bottom: 1px solid rgb(216, 216, 216);
+}
+
+.navbar {
+  /* background: #ffffff; */
+  background: #232f3e;
+}
+
+.nav-item a {
+  color: #000000;
+}
+.nav-item a:hover {
+  color: white;
+}
+footer {
+  background-color: #0c356a;
+  color: rgb(3, 15, 26);
+}
+
+.social-icon {
+  width: 30px; /* Atur lebar sesuai dengan preferensi Anda */
+  height: 30px; /* Atur tinggi sesuai dengan preferensi Anda */
+}
+.jumbotron {
+  background: #0c356a;
+  /* background: #ffff; */
+}
+.jumbotron h1 {
+  height: 100px;
+  color: white;
+}
+.about {
+  background: #ffff;
+}
+.hover-text:hover {
+  color: black;
+}
+.info-hover:hover {
+  color: white;
+}
+.info-hover {
+  color: black;
+}

@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* navbar start */
+.navbar-brand {
+  color: black;
+}
+.nav-item a {
+  font-weight: 500;
+  color: #000;
+}
+.nav-item a:hover {
+  color: #1c8098;
+}
+
+/* navbar end */
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.text-card-container {
+  display: flex;
+  align-items: center; /* Mengatur agar elemen-elemen dalam satu baris */
+}
+
+.text,
+.card {
+  text-align: left;
+  margin-top: 20px;
+}
+.text {
+  margin-top: 80px;
+  padding-left: 20px;
+}
+.img {
+  width: 50%; /* Lebar setengah dari parent */
+  text-align: right;
+  margin-top: 80px;
+  margin-right: 60px;
+}
+
+.img img {
+  width: 100%; /* Mengisi lebar parent */
+  max-width: 100%;
+  text-align: right;
+}
+.custom-card {
+  width: 150px; /* Sesuaikan ukuran card sesuai kebutuhan */
+  margin-left: 50px;
+}
+
+.display-1 {
+  color: #0047ab;
+  font-size: 40px;
+  font-family: "Poppins", sans-serif;
+  display: inline-block;
+}
+
+.btn.btn-outline-info {
+  background-color: #007bff; /* Warna latar belakang biru (#007BFF) */
+  color: #ffffff; /* Warna teks putih */
+}
+.custom-card img {
+  width: 100px; /* Lebar gambar 100px */
+  height: auto; /* Tinggi disesuaikan agar proporsi gambar tetap */
+}
+
+.image-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+}
+
+.image-container .btn {
+  margin-top: 10px; /* Tambahkan jarak di atas tombol */
+}
+
+.article-description {
+  margin-left: 55px;
+  margin-bottom: 20px;
+  color: #0047ab;
+}
+
+.card-texts {
+  font-size: 16px;
+}
+
+/* kartu kategori  */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.small-image img {
+  width: 40%; /* Tentukan lebar maksimum yang Anda inginkan */
+  height: auto; /* Pertahankan rasio aspek gambar */
+}
+.card-custom-width {
+  width: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+  margin-left: 20px;
+}
+.card-body img {
+  display: block; /* Membuat gambar menjadi blok element */
+  margin: 0 auto 10px; /* Memberikan margin bawah pada gambar */
+}
+.card a {
+  text-decoration: none;
+}
+
+.card a:hover {
+  /* background-color: #7a92ac; Warna latar belakang saat tautan disorot */
+  color: #fff; /* Warna teks saat tautan disorot */
+}
+
+.custom-link .new-link {
+  color: rgb(13, 13, 13); /* Warna teks tautan baru (misalnya, hijau) */
+  text-decoration: none;
+  text-align: center;
+  display: block;
+}
+
+.card-custom-width .card {
+  margin-left: 10px; /* Sesuaikan dengan jarak yang diinginkan */
+}
+/* footer */
+footer {
+  background: #1c8098;
+}
+footer .social-icon {
+  width: 30px; /* Atur lebar sesuai dengan preferensi Anda */
+  height: 30px; /* Atur tinggi sesuai dengan preferensi Anda */
+}
+
+footer a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+}
+footer a:hover {
+  color: black;
+}
+footer h5 {
+  color: rgb(255, 255, 255);
+}
+footer span {
+  color: #000000;
+}

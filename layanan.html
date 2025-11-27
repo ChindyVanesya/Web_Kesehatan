@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Layanan</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+      integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+      crossorigin="anonymous"
+    ></script>
+
+    <link rel="stylesheet" href="css/layanan.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+  </head>
+  <body>
+    <!-- Navbar start -->
+    <nav
+      class="navbar navbar-expand-md fixed-top"
+      style="background: rgba(255, 255, 255, 0.815)"
+    >
+      <div class="container">
+        <a class="navbar-brand text-black fs-3" href="index.html">
+          <img
+            src="img/logo.png"
+            alt=""
+            width="50"
+            height="50"
+            class="d-inline-block"
+          />
+          Sehat<span style="color: #1cbdcf; font-weight: 700">24</span>Jam
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-5">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#"></a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="dokter.html">Booking Dokter</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle w-70"
+                href="#"
+                role="button"
+                id="dropdownMenuLink"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Layanan
+              </a>
+
+              <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink">
+                <li>
+                  <a class="dropdown-item" href="layanan.html">Layanan</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="kategori.html">Kategori</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="prechat.html">Chat Dokter</a>
+                </li>
+                <li>
+                  <a class="dropdown-item" href="komunitas.html">Komunitas</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+          </ul>
+          <form class="d-flex ms-5">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-dark" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar end -->
+    <!-- search start -->
+    <section id="searc">
+      <div class="container w-50 my-3">
+        <div class="row">
+          <div class="col">
+            <input
+              type="text"
+              class="form-control"
+              placeholder="Search Layanan Kesehatan"
+              aria-label="search"
+            />
+          </div>
+          <div class="col-auto">
+            <button type="submit" class="btn btn-primary mb-3">Search</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- search end -->
+
+    <!-- card start -->
+    <section>
+      <div class="container">
+        <div class="row">
+          <div class="col mb-4">
+            <h2>Layanan Kesehatan</h2>
+          </div>
+        </div>
+        <div class="row">
+          <!-- layanan kesehatan -->
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-4 text-center mt-2">
+                  <a
+                    href="#informasi"
+                    data-bs-toggle="modal"
+                    class="text-decoration-none text-black"
+                  >
+                    <img
+                      src="img/spesial.webp"
+                      class="rounded-circle"
+                      alt="..."
+                      width="90"
+                    />
+                  </a>
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <a
+                      href="#informasi"
+                      data-bs-toggle="modal"
+                      class="text-decoration-none text-black"
+                      ><h5 class="card-title" data-target="#informasi">
+                        Layanan Kesehatan Spesialis
+                      </h5></a
+                    >
+
+                    <p class="card-text">
+                      <small class="text-muted"
+                        >Ahli Jantung, Ahli Bedah dan Psikiater
+                      </small>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Layanan kesehatan gigi -->
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-4 text-center mt-2">
+                  <a
+                    href="#informasi2"
+                    data-bs-toggle="modal"
+                    class="text-decoration-none text-black"
+                  >
+                    <img
+                      src="img/lg.jpg"
+                      class="rounded-circle"
+                      alt="..."
+                      width="90"
+                  /></a>
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <a
+                      href="#informasi2"
+                      data-bs-toggle="modal"
+                      class="text-decoration-none text-black"
+                      ><h5 class="card-title" data-target="#informasi">
+                        Layanan Kesehatan Gigi
+                      </h5></a
+                    >
+
+                    <p class="card-text">
+                      <small class="text-muted"
+                        >Pemeriksaan Gigi, pencabut gigi, perbaikan masalah
+                        gigi</small
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- kesehatan mental dan konselin -->
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-4 text-center mt-2">
+                  <img
+                    src="img/mental.jpg"
+                    class="rounded-circle"
+                    alt="..."
+                    width="90"
+                  />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">
+                      Layanan Kesehatan Mental dan konselin
+                    </h5>
+
+                    <p class="card-text">
+                      <small class="text-muted"
+                        >Depresi, kecemasan, gangguan mental</small
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- penyakit kronis -->
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-4 text-center mt-2">
+                  <img
+                    src="img/ld.png"
+                    class="rounded-circle"
+                    alt="..."
+                    width="90"
+                  />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Layanan Penyakit Kronis</h5>
+
+                    <p class="card-text">
+                      <small class="text-muted"
+                        >Diabetes, Hipertensi, penyakit jantung, kanker</small
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- pemeriksa lansia -->
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-4 text-center mt-2">
+                  <img
+                    src="img/lansia1.jpg"
+                    class="rounded-circle"
+                    alt="..."
+                    width="90"
+                  />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">layanan Pemeriksaan Lansia</h5>
+
+                    <p class="card-text">
+                      <small class="text-muted"
+                        >Populasi lansia, perawatan paliatif</small
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- pemeriksaan mata -->
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-4 text-center mt-2">
+                  <img
+                    src="img/mata.jpg"
+                    class="rounded-circle"
+                    alt="..."
+                    width="90"
+                  />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Layanan Kesehatan Mata</h5>
+
+                    <p class="card-text">
+                      <small class="text-muted"
+                        >Pemeriksaan mata, perawatan mata dll...</small
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- rehabilitasi fisik -->
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-4 text-center mt-2">
+                  <img
+                    src="img/rahabilitasi.jpg"
+                    class="rounded-circle"
+                    alt="..."
+                    width="90"
+                  />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Layanan Rehabilitasi Fisik</h5>
+
+                    <p class="card-text">
+                      <small class="text-muted"
+                        >Pemulihan Cedera atau operasi dan terapi fisik</small
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- kesehatan gizi -->
+          <div class="col-md-4">
+            <div class="card mb-3">
+              <div class="row g-0">
+                <div class="col-md-4 text-center mt-2">
+                  <img
+                    src="img/diet.png"
+                    class="rounded-circle"
+                    alt="..."
+                    width="90"
+                  />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Layanan Kesehatan Gizi</h5>
+
+                    <p class="card-text">
+                      <small class="text-muted"
+                        >Memperbaiki nutrisi, Perencanaan Diet, dan Konseling
+                        Gizi Ibu hamil</small
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- kesehatan reproduksi -->
+          <div class="col-md-4">
+            <div class="card mb-4">
+              <div class="row g-0">
+                <div class="col-md-4 text-center mt-2">
+                  <img
+                    src="img/l1.png"
+                    class="rounded-circle"
+                    alt="..."
+                    width="90"
+                  />
+                </div>
+                <div class="col-md-8">
+                  <div class="card-body">
+                    <h5 class="card-title">Layanan Kesehatan Reproduksi</h5>
+
+                    <p class="card-text">
+                      <small class="text-muted"
+                        >Kebidanan dan persalinan dll...
+                      </small>
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- card end -->
+
+    <br /><br /><br />
+    <!-- Promosi start -->
+    <div class="container m-5 zoom">
+      <h2>Artikel Lainnya</h2>
+      <br />
+      <div class="row">
+        <!-- card 1 -->
+        <div class="col-md-8 mb-3">
+          <div class="card bg-dark text-white border-0">
+            <img
+              src="img/image 15.png"
+              class="card-img opacity-50"
+              alt="Gambar Zoom Out"
+            />
+            <div class="card-img-overlay hover-text">
+              <h5 class="card-title">
+                15 Manfaat Susu Beruang untuk Kesehatan Tubuh
+              </h5>
+              <p class="card-text">
+                Beberapa kandungan nutrisi dalam susu beruang antara lain adalah
+                vitamin, protein dan lemak. Ketiganya baik untuk menjaga
+                kesehatan tubuh serta bagus untuk pertumbuhan. Beberapa
+                vitamin...
+              </p>
+              <p class="card-text">Terakhir diperbarui 3 menit yang lalu</p>
+            </div>
+          </div>
+        </div>
+        <!-- card 2 -->
+        <div class="col-md-4 mb-3">
+          <div class="card bg-dark text-white mb-2 border-0">
+            <img src="img/image 16.png" class="card-img opacity-50" alt="..." />
+            <div class="card-img-overlay hover-text" style="font-size: 14px">
+              <h5 class="card-title">
+                Kenali Manfaat Buah Kiwi Untuk Kesehatan
+              </h5>
+              <p class="card-text">
+                Manfaat buah kiwi untuk kesehatan sangatlah banyak, namun
+                sayangnya tidak banyak yang tidak tahu manfaat dari buah kiwi
+                tersebut...
+              </p>
+              <p class="card-text">Terakhir diperbarui 3 menit yang lalu</p>
+            </div>
+          </div>
+          <!-- card 2 -->
+          <div class="card bg-dark text-white mb-3 border-0">
+            <img src="img/image 18.png" class="card-img opacity-50" alt="..." />
+            <div class="card-img-overlay hover-text" style="font-size: 14px">
+              <h5 class="card-title">Makanan Yang Bernutrisi</h5>
+              <p class="card-text">
+                Sumber nutrisi terbaik yang diperlukan oleh tubuh banyak
+                terdapat pada sayur...
+              </p>
+              <p class="card-text">Terakhir diperbarui 3 menit yang lalu</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row">
+        <!-- card 3 -->
+        <div class="col-md-4 mb-3">
+          <div class="card bg-dark text-white border-0">
+            <img
+              src="img/gigifakta.jpg"
+              class="card-img opacity-50"
+              alt="..."
+            />
+            <div class="card-img-overlay hover-text" style="font-size: 14px">
+              <h5 class="card-title">
+                Fakta dan Mitos Seputar Kesehatan Gigi dan Mulut
+              </h5>
+              <p class="card-text">
+                Sikat gigi 2 kali sehari, setelah sarapan pagi dan sebelum
+                tidur....
+              </p>
+              <p class="card-text">Terakhir diperbarui 3 menit yang lalu</p>
+            </div>
+          </div>
+        </div>
+        <!-- card 4 -->
+        <div class="col-md-4 mb-3">
+          <div class="card bg-dark text-white w-100 border-0">
+            <img src="img/mental.png" class="card-img opacity-50" alt="..." />
+            <div class="card-img-overlay hover-text" style="font-size: 14px">
+              <h5 class="card-title">Kesehatan Mental Sedunia</h5>
+              <p class="card-text">
+                Hari Kesehatan Mental Sedunia hadir dengan tujuan untuk
+                meningkatkan kesadaran...
+              </p>
+              <p class="card-text">Last updated 3 mins ago</p>
+            </div>
+          </div>
+        </div>
+        <!-- card 5 -->
+        <div class="col-md-4 mb-3">
+          <div class="card bg-dark text-white w-100 border-0">
+            <img src="img/lari.jpeg" class="card-img opacity-50" alt="..." />
+            <div class="card-img-overlay hover-text" style="font-size: 14px">
+              <h5 class="card-title">Kesehatan Mental bagi remaja</h5>
+              <p class="card-text">
+                kesehatan mental merupakan aspek yang sangat penting bagi
+                remaja...
+              </p>
+              <p class="card-text">Terakhir diperbarui 3 menit yang lalu</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal -->
+    <div
+      class="modal fade"
+      id="informasi"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="exampleModalLabel">
+              Informasi Terkait
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Close"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <h5>Layanan Kesehatan Spesialis</h5>
+            <p>
+              Ini adalah layanan medis yang disediakan oleh dokter-dokter yang
+              memiliki pengetahuan dan keahlian khusus dalam bidang-bidang
+              tertentu, seperti kardiologi, onkologi, atau neurologi. Mereka
+              merawat pasien dengan kondisi medis yang memerlukan diagnosis dan
+              perawatan spesialis.
+            </p>
+            <hr />
+            <h5>Ketersediaan Dokter</h5>
+            <p>
+              Ahli Jantung <br />
+              Ahli Bedah <br />
+              Dokter Kulit <br />
+              Dokter Anak <br />
+              Psikiater
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- modal 2 -->
+    <div
+      class="modal fade"
+      id="informasi2"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="exampleModalLabel">
+              Informasi Terkait
+            </h5>
+            <button
+              type="button"
+              class="close"
+              data-dismiss="modal"
+              aria-label="Close"
+            >
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <h5>Layanan Kesehatan Gigi</h5>
+            <p>
+              Layanan ini melibatkan perawatan kesehatan gigi dan mulut. Dokter
+              gigi merawat masalah gigi, gusi, dan rongga mulut. Layanan
+              termasuk pembersihan gigi, penambalan, pencabutan gigi, perawatan
+              akar gigi, dan pemasangan mahkota gigi.
+            </p>
+            <hr />
+            <h5>Ketersediaan Dokter</h5>
+            <p>
+              Pembersihan Gigi <br />
+              Pencabut Gigi <br />
+              Perbaikan Gigi <br />
+              Perawatan Gigi berlubang <br />
+              Pengganti Gigi hilang
+            </p>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-dismiss="modal"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- tentang start -->
+    <section id="about">
+      <div class="container mb-5" style="margin: 10rem 5%">
+        <div class="row">
+          <div class="col-md-5 mt-5 mb-5">
+            <img
+              src="img/aboutlayanan1.jpeg"
+              alt=""
+              width="500"
+              style="border-radius: 20px"
+            />
+          </div>
+          <div class="col-md-6 mb-3">
+            <div class="card-body" style="text-align: justify">
+              <h4 class="text-center fw-bold">Tentang Layanan</h4>
+              <p class="fs-5">
+                Layanan kesehatan adalah sistem atau rangkaian pelayanan yang
+                menyediakan perawatan, diagnosis, pencegahan penyakit, dan
+                promosi kesehatan kepada individu atau komunitas. Tujuannya
+                adalah untuk memelihara, memulihkan, atau meningkatkan kesehatan
+                fisik dan mental individu serta masyarakat secara keseluruhan.
+                Layanan kesehatan dapat disediakan oleh berbagai pihak, termasuk
+                rumah sakit, klinik, dokter, perawat, ahli gizi, dan penyedia
+                layanan kesehatan lainnya.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- tentang end -->
+
+    <!-- footer start -->
+    <footer>
+      <div class="row">
+        <div
+          class="col-md-2"
+          style="margin: 5%; margin-top: 100px; margin-right: 10px"
+        >
+          <div class="card-body text-white" style="margin-right: 10px">
+            <h2>Sehat<span style="font-weight: 700">24</span>Jam</h2>
+            <p class="text-white">
+              Sehat24Jam Menyediakan layanan 24 jam untuk Anda untuk membuat
+              keputusan kesehatan agar bisa hidup Bahagia
+            </p>
+          </div>
+        </div>
+        <div class="col-md-2" style="margin: 5%; margin-top: 100px">
+          <div class="card-body">
+            <h5>Detail</h5>
+            <a href="#">Ketentuan Pengguna</a><br />
+            <a href="#"> Kebijakan Privasi</a><br />
+            <a href="#">Syarat & Ketentuan</a><br />
+            <a href="layanan.html">Layanan</a><br />
+            <a href="#">Kategori</a><br />
+            <a href="#">Chat dokter</a><br />
+            <a href="dokter.html">Booking Dokter</a><br />
+          </div>
+        </div>
+        <div class="col-md-2" style="margin-top: 100px">
+          <div class="card-title text-white">
+            <h5>Addres</h5>
+            <p>Alamat : Jln. Diponegoro NO. 123, Kota Salatiga</p>
+            <h5>Email</h5>
+            <p>info@Sehat24Jam.com</p>
+            <h5>Phone</h5>
+            <p>Telepon : (123) 457-7890</p>
+          </div>
+          <h5>Follow Us</h5>
+          <ul class="list-unstyled list-inline">
+            <!-- <li>Temukan kami dalam</li> -->
+            <li class="list-inline-item mt-2">
+              <a href="#">
+                <img
+                  src="img/🦆 icon _facebook icon_.png"
+                  alt="Facebook"
+                  class="social-icon"
+                />
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a href="#">
+                <img
+                  src="img/🦆 icon _twitter icon_.png"
+                  alt="Twitter"
+                  class="social-icon"
+                />
+              </a>
+            </li>
+            <li class="list-inline-item">
+              <a href="#">
+                <img
+                  src="img/🦆 icon _instagram icon_.png"
+                  alt="Instagram"
+                  class="social-icon"
+                />
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-md-3" style="margin-top: 100px">
+          <h5>Contact</h5>
+          <div class="mb-3 opacity-75">
+            <label for="formGroupExampleInput" class="form-label"
+              >Username</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="formGroupExampleInput"
+              placeholder=""
+            />
+          </div>
+          <div class="mb-3 opacity-75">
+            <label for="formGroupExampleInput2" class="form-label">Email</label>
+            <input
+              type="text"
+              class="form-control"
+              id="formGroupExampleInput2"
+              placeholder=""
+            />
+          </div>
+          <div class="mb-3 form-floating opacity-75">
+            <textarea
+              class="form-control"
+              placeholder="Leave a comment here"
+              id="floatingTextarea2"
+              style="height: 100px"
+            ></textarea>
+            <label for="floatingTextarea2">Comments</label>
+          </div>
+          <button type="button" class="btn btn-outline-light">Success</button>
+        </div>
+        <p class="text-center text-white">
+          &copy; 2023 Sehat24Jam.com. Hak cipta dilindungi.
+        </p>
+      </div>
+    </footer>
+    <!-- footer End -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
